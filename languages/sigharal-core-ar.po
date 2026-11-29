@@ -1,0 +1,495 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: sigharal-core 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: sigharal-core\n"
+
+msgid "Search engine title and description"
+msgstr "عنوان ووصف محركات البحث"
+
+msgid "SEO title"
+msgstr "عنوان SEO"
+
+msgid "Up to 60 characters. Leave empty to use the page title."
+msgstr "حتى 60 حرفًا. اتركه فارغًا لاستخدام عنوان الصفحة."
+
+msgid "Meta description"
+msgstr "الوصف التعريفي"
+
+msgid "Up to 155 characters shown under the title in Google. Leave empty to use the excerpt or short description."
+msgstr "حتى 155 حرفًا تظهر تحت العنوان في Google. اتركه فارغًا لاستخدام المقتطف أو الوصف المختصر."
+
+msgid "Printed book"
+msgstr "كتاب مطبوع"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "What’s included"
+msgstr "ماذا يتضمن"
+
+msgid "Shipped to your address"
+msgstr "يُشحن إلى عنوانك"
+
+msgid "Pay by card, or cash on delivery in Morocco"
+msgstr "ادفع بالبطاقة، أو نقدًا عند الاستلام داخل المغرب"
+
+msgid "PDF download"
+msgstr "نسخة PDF للتحميل"
+
+msgid "Download links right after card payment"
+msgstr "روابط التحميل فور الدفع بالبطاقة"
+
+msgid "Nothing is shipped"
+msgstr "لا يُشحن أي شيء"
+
+msgid "Choose your edition"
+msgstr "اختر النسخة"
+
+msgid "Buy now"
+msgstr "اشترِ الآن"
+
+msgid "FAQ"
+msgstr "الأسئلة الشائعة"
+
+msgid "Frequently asked questions"
+msgstr "الأسئلة الشائعة"
+
+msgid "Age"
+msgstr "العمر"
+
+msgid "Difficulty"
+msgstr "مستوى الصعوبة"
+
+msgid "Construction type"
+msgstr "نوع البناء"
+
+msgid "Edition"
+msgstr "النسخة"
+
+msgid "Category"
+msgstr "القسم"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Price (%s)"
+msgstr "السعر (%s)"
+
+msgid "From"
+msgstr "من"
+
+msgid "Minimum price"
+msgstr "أدنى سعر"
+
+msgid "To"
+msgstr "إلى"
+
+msgid "Maximum price"
+msgstr "أعلى سعر"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Clear filters"
+msgstr "مسح الفلاتر"
+
+msgid "Filter products"
+msgstr "تصفية المنتجات"
+
+msgid "Store setup"
+msgstr "إعداد المتجر"
+
+msgid "Sigharal Mubdiin:"
+msgstr "صغار المبدعين:"
+
+msgid "Run the one-click store setup to create categories, pages, menus and the first book."
+msgstr "شغّل إعداد المتجر بضغطة واحدة لإنشاء الأقسام والصفحات والقوائم والكتاب الأول."
+
+msgid "Open store setup"
+msgstr "افتح إعداد المتجر"
+
+msgid "Sigharal Mubdiin — store setup"
+msgstr "صغار المبدعين — إعداد المتجر"
+
+msgid "Safe to run more than once: existing pages, categories and products are kept and only missing items are created."
+msgstr "آمن للتشغيل أكثر من مرة: تبقى الصفحات والأقسام والمنتجات الموجودة كما هي، ويُنشأ الناقص فقط."
+
+msgid "The Sigharal Mubdiin theme is not installed. The homepage sections come from that theme."
+msgstr "قالب صغار المبدعين غير مثبت. أقسام الصفحة الرئيسية تأتي من هذا القالب."
+
+msgid "Store currency"
+msgstr "عملة المتجر"
+
+msgid "Book 1 price — printed book (shipped)"
+msgstr "سعر الكتاب 1: النسخة المطبوعة (مع الشحن)"
+
+msgid "Placeholder, confirm against your printing cost."
+msgstr "سعر مقترح، راجعه حسب تكلفة الطباعة."
+
+msgid "Book 1 price — PDF download"
+msgstr "سعر الكتاب 1: نسخة PDF"
+
+msgid "Printed copies in stock"
+msgstr "عدد النسخ المطبوعة في المخزون"
+
+msgid "Leave empty if you print on demand (no stock limit)."
+msgstr "اتركه فارغًا إذا كنت تطبع حسب الطلب (بلا حدّ للمخزون)."
+
+msgid "Book 1 PDF (the file customers download)"
+msgstr "ملف PDF للكتاب 1 (الملف الذي يحمّله العميل)"
+
+msgid "Stored in WooCommerce’s protected downloads folder, never in a public folder. You can also add it later under Products → Variations → Downloadable files."
+msgstr "يُحفظ في مجلد التنزيلات المحمي في ووكومرس، وليس في مجلد عام. ويمكنك إضافته لاحقًا من المنتجات ← الأنواع ← الملفات القابلة للتنزيل."
+
+msgid "Optional extra download (ZIP of SVG templates)"
+msgstr "ملف إضافي اختياري (ZIP لقوالب SVG)"
+
+msgid "Visibility"
+msgstr "الظهور"
+
+msgid "Keep the store in “Coming soon” mode (only logged-in admins see it) until you launch."
+msgstr "أبقِ المتجر في وضع «قريبًا» (لا يراه إلا المدير المسجّل) حتى الإطلاق."
+
+msgid "Run store setup"
+msgstr "شغّل إعداد المتجر"
+
+msgid "Last run"
+msgstr "آخر تشغيل"
+
+msgid "Not allowed."
+msgstr "غير مسموح."
+
+msgid "Analytics"
+msgstr "التحليلات"
+
+msgid "Paste your IDs to switch tracking on. Leave a field empty to keep it off. Mention any tool you enable in your privacy policy."
+msgstr "الصق المعرّفات لتفعيل التتبع، واترك الحقل فارغًا لإبقائه معطّلًا. اذكر أي أداة تفعّلها في سياسة الخصوصية."
+
+msgid "Google Analytics 4 measurement ID"
+msgstr "معرّف القياس في Google Analytics 4"
+
+msgid "Google Search Console verification code"
+msgstr "رمز التحقق من Google Search Console"
+
+msgid "The HTML-tag method: paste the whole tag or only its content value. Submit /wp-sitemap.xml in Search Console afterwards."
+msgstr "طريقة وسم HTML: الصق الوسم كاملًا أو قيمة content فقط. ثم أرسل /wp-sitemap.xml في Search Console."
+
+msgid "Meta Pixel ID"
+msgstr "معرّف Meta Pixel"
+
+msgid "General question"
+msgstr "سؤال عام"
+
+msgid "Help with an order or download"
+msgstr "مساعدة في طلب أو تحميل"
+
+msgid "School / classroom licence"
+msgstr "مدرسة / ترخيص صفّ دراسي"
+
+msgid "Partnership or wholesale"
+msgstr "شراكة أو بيع بالجملة"
+
+msgid "Thank you! Your message has been sent. We usually reply within one working day."
+msgstr "شكرًا لك! وصلتنا رسالتك، وعادةً نرد خلال يوم عمل واحد."
+
+msgid "Please fill in your name, a valid email and your message."
+msgstr "يرجى كتابة اسمك وبريد إلكتروني صحيح ورسالتك."
+
+msgid "Too many messages. Please try again later."
+msgstr "رسائل كثيرة. يرجى المحاولة لاحقًا."
+
+msgid "Your name"
+msgstr "اسمك"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Phone (optional)"
+msgstr "الهاتف (اختياري)"
+
+msgid "Topic"
+msgstr "الموضوع"
+
+msgid "Message"
+msgstr "الرسالة"
+
+msgid "Send message"
+msgstr "أرسل الرسالة"
+
+msgid "[%1$s] New message: %2$s"
+msgstr "[%1$s] رسالة جديدة: %2$s"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Phone"
+msgstr "الهاتف"
+
+msgid "The login details are incorrect."
+msgstr "بيانات الدخول غير صحيحة."
+
+msgid "Testimonials"
+msgstr "آراء العملاء"
+
+msgid "Testimonial"
+msgstr "رأي عميل"
+
+msgid "Add testimonial"
+msgstr "أضف رأي عميل"
+
+msgid "Edit testimonial"
+msgstr "عدّل رأي العميل"
+
+msgid "Question"
+msgstr "سؤال"
+
+msgid "Add question"
+msgstr "أضف سؤالًا"
+
+msgid "Edit question"
+msgstr "عدّل السؤال"
+
+msgid "FAQ groups"
+msgstr "مجموعات الأسئلة"
+
+msgid "FAQ group"
+msgstr "مجموعة أسئلة"
+
+msgid "Contact messages"
+msgstr "رسائل التواصل"
+
+msgid "Contact message"
+msgstr "رسالة تواصل"
+
+msgid "Testimonial details"
+msgstr "تفاصيل الرأي"
+
+msgid "Role (e.g. Mother of Omar, 9)"
+msgstr "الصفة (مثال: والدة عمر، 9 سنوات)"
+
+msgid "Rating (1–5)"
+msgstr "التقييم (1–5)"
+
+msgid "Publish only real feedback you have permission to share. Title = customer name, content = their words."
+msgstr "انشر فقط آراء حقيقية لديك إذن بمشاركتها. العنوان = اسم العميل، المحتوى = كلماته."
+
+msgid "Subject"
+msgstr "الموضوع"
+
+msgid "Thank you! You are now in the Little Inventors club."
+msgstr "شكرًا لك! أصبحت الآن في نادي المخترعين الصغار."
+
+msgid "You are already subscribed. Thank you!"
+msgstr "أنت مشترك بالفعل. شكرًا لك!"
+
+msgid "Please enter a valid email address and accept the consent box."
+msgstr "يرجى إدخال بريد إلكتروني صحيح والموافقة على خانة الإذن."
+
+msgid "Too many attempts. Please try again later."
+msgstr "محاولات كثيرة. يرجى المحاولة لاحقًا."
+
+msgid "You have been unsubscribed. We are sorry to see you go."
+msgstr "تم إلغاء اشتراكك. يؤسفنا رحيلك."
+
+msgid "Email address"
+msgstr "البريد الإلكتروني"
+
+msgid "Your email address"
+msgstr "بريدك الإلكتروني"
+
+msgid "Subscribe"
+msgstr "اشترك"
+
+msgid "I agree to receive emails and accept the <a href=\"%s\">privacy policy</a>."
+msgstr "أوافق على تلقي الرسائل وعلى <a href=\"%s\">سياسة الخصوصية</a>."
+
+msgid "I agree to receive emails from the store."
+msgstr "أوافق على تلقي رسائل من المتجر."
+
+msgid "Newsletter subscribers"
+msgstr "مشتركو النشرة البريدية"
+
+msgid "Subscribers"
+msgstr "المشتركون"
+
+msgid "Active subscribers: %s"
+msgstr "المشتركون النشطون: %s"
+
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Source"
+msgstr "المصدر"
+
+msgid "Consent date (UTC)"
+msgstr "تاريخ الموافقة (UTC)"
+
+msgid "No subscribers yet."
+msgstr "لا يوجد مشتركون بعد."
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "978-…  (leave empty if none)"
+msgstr "978-…  (اتركه فارغًا إن لم يوجد)"
+
+msgid "Minimum age"
+msgstr "أقل عمر"
+
+msgid "Maximum age"
+msgstr "أكبر عمر"
+
+msgid "Estimated assembly time"
+msgstr "مدة التجميع التقريبية"
+
+msgid "e.g. 2.5–3.5 hours (two sessions)"
+msgstr "مثال: 2.5–3.5 ساعات (جلستان)"
+
+msgid "Number of pages"
+msgstr "عدد الصفحات"
+
+msgid "Paper size"
+msgstr "مقاس الورق"
+
+msgid "Recommended paper thickness"
+msgstr "سماكة الورق المقترحة"
+
+msgid "e.g. 220–250 gsm card"
+msgstr "مثال: كرتون 220–250 غم/م²"
+
+msgid "Finished model dimensions"
+msgstr "أبعاد النموذج النهائي"
+
+msgid "e.g. 180 × 98 × 60 mm (H × W × D)"
+msgstr "مثال: 180 × 98 × 60 مم (ارتفاع × عرض × عمق)"
+
+msgid "Number of pieces"
+msgstr "عدد القطع"
+
+msgid "Format"
+msgstr "الصيغة"
+
+msgid "e.g. Printable PDF (A4)"
+msgstr "مثال: PDF جاهز للطباعة (A4)"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "e.g. Arabic"
+msgstr "مثال: العربية"
+
+msgid "What’s included (one per line)"
+msgstr "ماذا يتضمن (عنصر في كل سطر)"
+
+msgid "Required tools (one per line)"
+msgstr "الأدوات المطلوبة (أداة في كل سطر)"
+
+msgid "Materials needed (one per line)"
+msgstr "المواد المطلوبة (مادة في كل سطر)"
+
+msgid "Educational objectives (one per line)"
+msgstr "الأهداف التعليمية (هدف في كل سطر)"
+
+msgid "Assembly instructions preview images"
+msgstr "صور معاينة تعليمات التجميع"
+
+msgid "Sample pages shown in the “Inside the book” tab."
+msgstr "صفحات نموذجية تظهر في تبويب «داخل الكتاب»."
+
+msgid "Free sample PDF (URL, optional)"
+msgstr "رابط عينة PDF مجانية (اختياري)"
+
+msgid "Book details"
+msgstr "تفاصيل الكتاب"
+
+msgid "Age range and difficulty are set in the Attributes tab (Age, Difficulty) so customers can filter by them."
+msgstr "يُحدَّد العمر ومستوى الصعوبة من تبويب «الخصائص» (العمر، مستوى الصعوبة) ليتمكن العملاء من التصفية بهما."
+
+msgid "Choose images"
+msgstr "اختر الصور"
+
+msgid "%1$s–%2$s years"
+msgstr "%1$s–%2$s سنة"
+
+msgid "%s years"
+msgstr "%s سنة"
+
+msgid "Recommended age"
+msgstr "العمر المناسب"
+
+msgid "Build time"
+msgstr "مدة البناء"
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "Pieces"
+msgstr "القطع"
+
+msgid "Finished size"
+msgstr "المقاس النهائي"
+
+msgid "Specifications"
+msgstr "المواصفات"
+
+msgid "What your child learns"
+msgstr "ماذا يتعلم طفلك"
+
+msgid "Inside the book"
+msgstr "داخل الكتاب"
+
+msgid "Required tools"
+msgstr "الأدوات المطلوبة"
+
+msgid "Materials needed"
+msgstr "المواد المطلوبة"
+
+msgid "SKU"
+msgstr "رمز المنتج"
+
+msgid "Download a free sample"
+msgstr "حمّل عينة مجانية"
+
+msgid "No special offers right now. Join our newsletter to be the first to hear about the next one."
+msgstr "لا توجد عروض حاليًا. اشترك في النشرة البريدية لتعرف أولًا بالعرض القادم."
+
+msgid "New books are on the way. Check back soon!"
+msgstr "كتب جديدة في الطريق. عُد قريبًا!"
+
+msgid "Coming soon"
+msgstr "قريبًا"
+
+msgid "Review of %s"
+msgstr "تقييم لـ %s"
+
+msgid "We are a new store and our first families are building right now. After your child builds a model, share your experience in a product review — it helps other parents choose."
+msgstr "متجرنا جديد، وأول العائلات تبني نماذجها الآن. بعد أن يُكمل طفلك نموذجه، شاركنا تجربتك في تقييم المنتج لتساعد الأهل الآخرين على الاختيار."
+
+msgid "Browse the books"
+msgstr "تصفّح الكتب"
+
+msgid "Rated %1$s out of 5 from %2$s reviews"
+msgstr "التقييم %1$s من 5 بناءً على %2$s تقييمات"
+
+msgid "Verified buyer"
+msgstr "مشترٍ موثّق"
+
+msgid "Rated %d out of 5"
+msgstr "التقييم %d من 5"
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "لا كتب"
+msgstr[1] "كتاب واحد"
+msgstr[2] "كتابان"
+msgstr[3] "%s كتب"
+msgstr[4] "%s كتابًا"
+msgstr[5] "%s كتاب"

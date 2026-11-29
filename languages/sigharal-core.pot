@@ -1,0 +1,491 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: sigharal-core 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sigharal-core\n"
+
+msgid "Search engine title and description"
+msgstr ""
+
+msgid "SEO title"
+msgstr ""
+
+msgid "Up to 60 characters. Leave empty to use the page title."
+msgstr ""
+
+msgid "Meta description"
+msgstr ""
+
+msgid "Up to 155 characters shown under the title in Google. Leave empty to use the excerpt or short description."
+msgstr ""
+
+msgid "Printed book"
+msgstr ""
+
+msgid "PDF"
+msgstr ""
+
+msgid "What’s included"
+msgstr ""
+
+msgid "Shipped to your address"
+msgstr ""
+
+msgid "Pay by card, or cash on delivery in Morocco"
+msgstr ""
+
+msgid "PDF download"
+msgstr ""
+
+msgid "Download links right after card payment"
+msgstr ""
+
+msgid "Nothing is shipped"
+msgstr ""
+
+msgid "Choose your edition"
+msgstr ""
+
+msgid "Buy now"
+msgstr ""
+
+msgid "FAQ"
+msgstr ""
+
+msgid "Frequently asked questions"
+msgstr ""
+
+msgid "Age"
+msgstr ""
+
+msgid "Difficulty"
+msgstr ""
+
+msgid "Construction type"
+msgstr ""
+
+msgid "Edition"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Price (%s)"
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "Minimum price"
+msgstr ""
+
+msgid "To"
+msgstr ""
+
+msgid "Maximum price"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Clear filters"
+msgstr ""
+
+msgid "Filter products"
+msgstr ""
+
+msgid "Store setup"
+msgstr ""
+
+msgid "Sigharal Mubdiin:"
+msgstr ""
+
+msgid "Run the one-click store setup to create categories, pages, menus and the first book."
+msgstr ""
+
+msgid "Open store setup"
+msgstr ""
+
+msgid "Sigharal Mubdiin — store setup"
+msgstr ""
+
+msgid "Safe to run more than once: existing pages, categories and products are kept and only missing items are created."
+msgstr ""
+
+msgid "The Sigharal Mubdiin theme is not installed. The homepage sections come from that theme."
+msgstr ""
+
+msgid "Store currency"
+msgstr ""
+
+msgid "Book 1 price — printed book (shipped)"
+msgstr ""
+
+msgid "Placeholder, confirm against your printing cost."
+msgstr ""
+
+msgid "Book 1 price — PDF download"
+msgstr ""
+
+msgid "Printed copies in stock"
+msgstr ""
+
+msgid "Leave empty if you print on demand (no stock limit)."
+msgstr ""
+
+msgid "Book 1 PDF (the file customers download)"
+msgstr ""
+
+msgid "Stored in WooCommerce’s protected downloads folder, never in a public folder. You can also add it later under Products → Variations → Downloadable files."
+msgstr ""
+
+msgid "Optional extra download (ZIP of SVG templates)"
+msgstr ""
+
+msgid "Visibility"
+msgstr ""
+
+msgid "Keep the store in “Coming soon” mode (only logged-in admins see it) until you launch."
+msgstr ""
+
+msgid "Run store setup"
+msgstr ""
+
+msgid "Last run"
+msgstr ""
+
+msgid "Not allowed."
+msgstr ""
+
+msgid "Analytics"
+msgstr ""
+
+msgid "Paste your IDs to switch tracking on. Leave a field empty to keep it off. Mention any tool you enable in your privacy policy."
+msgstr ""
+
+msgid "Google Analytics 4 measurement ID"
+msgstr ""
+
+msgid "Google Search Console verification code"
+msgstr ""
+
+msgid "The HTML-tag method: paste the whole tag or only its content value. Submit /wp-sitemap.xml in Search Console afterwards."
+msgstr ""
+
+msgid "Meta Pixel ID"
+msgstr ""
+
+msgid "General question"
+msgstr ""
+
+msgid "Help with an order or download"
+msgstr ""
+
+msgid "School / classroom licence"
+msgstr ""
+
+msgid "Partnership or wholesale"
+msgstr ""
+
+msgid "Thank you! Your message has been sent. We usually reply within one working day."
+msgstr ""
+
+msgid "Please fill in your name, a valid email and your message."
+msgstr ""
+
+msgid "Too many messages. Please try again later."
+msgstr ""
+
+msgid "Your name"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Phone (optional)"
+msgstr ""
+
+msgid "Topic"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Send message"
+msgstr ""
+
+msgid "[%1$s] New message: %2$s"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "The login details are incorrect."
+msgstr ""
+
+msgid "Testimonials"
+msgstr ""
+
+msgid "Testimonial"
+msgstr ""
+
+msgid "Add testimonial"
+msgstr ""
+
+msgid "Edit testimonial"
+msgstr ""
+
+msgid "Question"
+msgstr ""
+
+msgid "Add question"
+msgstr ""
+
+msgid "Edit question"
+msgstr ""
+
+msgid "FAQ groups"
+msgstr ""
+
+msgid "FAQ group"
+msgstr ""
+
+msgid "Contact messages"
+msgstr ""
+
+msgid "Contact message"
+msgstr ""
+
+msgid "Testimonial details"
+msgstr ""
+
+msgid "Role (e.g. Mother of Omar, 9)"
+msgstr ""
+
+msgid "Rating (1–5)"
+msgstr ""
+
+msgid "Publish only real feedback you have permission to share. Title = customer name, content = their words."
+msgstr ""
+
+msgid "Subject"
+msgstr ""
+
+msgid "Thank you! You are now in the Little Inventors club."
+msgstr ""
+
+msgid "You are already subscribed. Thank you!"
+msgstr ""
+
+msgid "Please enter a valid email address and accept the consent box."
+msgstr ""
+
+msgid "Too many attempts. Please try again later."
+msgstr ""
+
+msgid "You have been unsubscribed. We are sorry to see you go."
+msgstr ""
+
+msgid "Email address"
+msgstr ""
+
+msgid "Your email address"
+msgstr ""
+
+msgid "Subscribe"
+msgstr ""
+
+msgid "I agree to receive emails and accept the <a href=\"%s\">privacy policy</a>."
+msgstr ""
+
+msgid "I agree to receive emails from the store."
+msgstr ""
+
+msgid "Newsletter subscribers"
+msgstr ""
+
+msgid "Subscribers"
+msgstr ""
+
+msgid "Active subscribers: %s"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Consent date (UTC)"
+msgstr ""
+
+msgid "No subscribers yet."
+msgstr ""
+
+msgid "ISBN"
+msgstr ""
+
+msgid "978-…  (leave empty if none)"
+msgstr ""
+
+msgid "Minimum age"
+msgstr ""
+
+msgid "Maximum age"
+msgstr ""
+
+msgid "Estimated assembly time"
+msgstr ""
+
+msgid "e.g. 2.5–3.5 hours (two sessions)"
+msgstr ""
+
+msgid "Number of pages"
+msgstr ""
+
+msgid "Paper size"
+msgstr ""
+
+msgid "Recommended paper thickness"
+msgstr ""
+
+msgid "e.g. 220–250 gsm card"
+msgstr ""
+
+msgid "Finished model dimensions"
+msgstr ""
+
+msgid "e.g. 180 × 98 × 60 mm (H × W × D)"
+msgstr ""
+
+msgid "Number of pieces"
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "e.g. Printable PDF (A4)"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "e.g. Arabic"
+msgstr ""
+
+msgid "What’s included (one per line)"
+msgstr ""
+
+msgid "Required tools (one per line)"
+msgstr ""
+
+msgid "Materials needed (one per line)"
+msgstr ""
+
+msgid "Educational objectives (one per line)"
+msgstr ""
+
+msgid "Assembly instructions preview images"
+msgstr ""
+
+msgid "Sample pages shown in the “Inside the book” tab."
+msgstr ""
+
+msgid "Free sample PDF (URL, optional)"
+msgstr ""
+
+msgid "Book details"
+msgstr ""
+
+msgid "Age range and difficulty are set in the Attributes tab (Age, Difficulty) so customers can filter by them."
+msgstr ""
+
+msgid "Choose images"
+msgstr ""
+
+msgid "%1$s–%2$s years"
+msgstr ""
+
+msgid "%s years"
+msgstr ""
+
+msgid "Recommended age"
+msgstr ""
+
+msgid "Build time"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Pieces"
+msgstr ""
+
+msgid "Finished size"
+msgstr ""
+
+msgid "Specifications"
+msgstr ""
+
+msgid "What your child learns"
+msgstr ""
+
+msgid "Inside the book"
+msgstr ""
+
+msgid "Required tools"
+msgstr ""
+
+msgid "Materials needed"
+msgstr ""
+
+msgid "SKU"
+msgstr ""
+
+msgid "Download a free sample"
+msgstr ""
+
+msgid "No special offers right now. Join our newsletter to be the first to hear about the next one."
+msgstr ""
+
+msgid "New books are on the way. Check back soon!"
+msgstr ""
+
+msgid "Coming soon"
+msgstr ""
+
+msgid "Review of %s"
+msgstr ""
+
+msgid "We are a new store and our first families are building right now. After your child builds a model, share your experience in a product review — it helps other parents choose."
+msgstr ""
+
+msgid "Browse the books"
+msgstr ""
+
+msgid "Rated %1$s out of 5 from %2$s reviews"
+msgstr ""
+
+msgid "Verified buyer"
+msgstr ""
+
+msgid "Rated %d out of 5"
+msgstr ""
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] ""
+msgstr[1] ""
