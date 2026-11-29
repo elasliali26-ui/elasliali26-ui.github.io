@@ -1,0 +1,63 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": { "contentSize": "760px", "wideSize": "1240px" },
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{ "slug": "navy", "name": "Navy (ink)", "color": "#1D3557" },
+				{ "slug": "teal", "name": "Teal (engineering)", "color": "#2F7F93" },
+				{ "slug": "orange", "name": "Orange (action)", "color": "#F28C28" },
+				{ "slug": "yellow", "name": "Yellow (idea)", "color": "#FFD166" },
+				{ "slug": "pink", "name": "Pink (accent)", "color": "#EF476F" },
+				{ "slug": "sky", "name": "Sky", "color": "#9CC7DD" },
+				{ "slug": "paper", "name": "Paper", "color": "#EAF5F8" },
+				{ "slug": "cream", "name": "Cream", "color": "#FFF8EC" },
+				{ "slug": "white", "name": "White", "color": "#FFFFFF" },
+				{ "slug": "muted", "name": "Muted text", "color": "#51667A" }
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{ "slug": "cairo", "name": "Cairo", "fontFamily": "Cairo, 'Segoe UI', Tahoma, sans-serif" }
+			],
+			"fontSizes": [
+				{ "slug": "small", "name": "Small", "size": "0.875rem" },
+				{ "slug": "medium", "name": "Medium", "size": "1.0625rem" },
+				{ "slug": "large", "name": "Large", "size": "1.375rem", "fluid": { "min": "1.2rem", "max": "1.375rem" } },
+				{ "slug": "x-large", "name": "X-Large", "size": "2rem", "fluid": { "min": "1.6rem", "max": "2rem" } },
+				{ "slug": "xx-large", "name": "Display", "size": "3.25rem", "fluid": { "min": "2.1rem", "max": "3.25rem" } }
+			]
+		},
+		"spacing": {
+			"units": [ "px", "rem", "%", "vw" ],
+			"spacingSizes": [
+				{ "slug": "20", "name": "XS", "size": "0.5rem" },
+				{ "slug": "30", "name": "S", "size": "1rem" },
+				{ "slug": "40", "name": "M", "size": "1.5rem" },
+				{ "slug": "50", "name": "L", "size": "2.5rem" },
+				{ "slug": "60", "name": "XL", "size": "4rem" },
+				{ "slug": "70", "name": "XXL", "size": "6rem" }
+			]
+		},
+		"custom": { "radius": { "s": "10px", "m": "18px", "l": "28px", "pill": "999px" } }
+	},
+	"styles": {
+		"color": { "background": "var(--wp--preset--color--white)", "text": "var(--wp--preset--color--navy)" },
+		"typography": { "fontFamily": "var(--wp--preset--font-family--cairo)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.75" },
+		"elements": {
+			"link": { "color": { "text": "var(--wp--preset--color--teal)" } },
+			"heading": { "typography": { "fontWeight": "800", "lineHeight": "1.35" }, "color": { "text": "var(--wp--preset--color--navy)" } },
+			"button": {
+				"color": { "background": "var(--wp--preset--color--orange)", "text": "var(--wp--preset--color--navy)" },
+				"typography": { "fontWeight": "700" },
+				"border": { "radius": "999px" }
+			}
+		}
+	}
+}

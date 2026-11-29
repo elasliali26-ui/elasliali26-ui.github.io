@@ -1,0 +1,10 @@
+/* Cairo variable font (weights 400–800), Arabic + Latin in one file so mixed
+   Arabic/number runs shape correctly. SIL Open Font License 1.1 — see assets/fonts/OFL.txt.
+   Self-hosted: no requests to third-party font services. */
+@font-face {
+	font-family: Cairo;
+	font-style: normal;
+	font-weight: 400 800;
+	font-display: swap;
+	src: url(../fonts/cairo-variable.woff2) format("woff2-variations"), url(../fonts/cairo-variable.woff2) format("woff2");
+}

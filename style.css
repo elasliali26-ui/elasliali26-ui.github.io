@@ -1,0 +1,17 @@
+/*
+Theme Name:        Sigharal Mubdiin — صغار المبدعين
+Theme URI:         https://example.com/
+Description:       Arabic-first (RTL) WooCommerce theme for an educational paper-engineering book shop for children aged 6–12. Lightweight (no jQuery on the front end, self-hosted Cairo font), block-editor patterns for every homepage section, accessible and translation-ready (en/fr/es ready through .po files).
+Version:           1.1.0
+Requires at least: 6.6
+Tested up to:      7.1
+Requires PHP:      8.0
+Author:            Sigharal Mubdiin
+License:           GPL-2.0-or-later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       sigharal-mubdiin
+Tags:              e-commerce, rtl-language-support, education, custom-logo, custom-menu, block-patterns, translation-ready, wide-blocks
+WC requires at least: 9.0
+*/
+
+/* Styles live in assets/css/. This file only carries the theme header. */

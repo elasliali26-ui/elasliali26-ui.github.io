@@ -1,0 +1,230 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: sigharal-mubdiin 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sigharal-mubdiin\n"
+
+msgid "Ideas, projects and guides for young inventors, parents and teachers."
+msgstr ""
+
+msgid "Search results for “%s”"
+msgstr ""
+
+msgid "Blog"
+msgstr ""
+
+msgid "Nothing here yet."
+msgstr ""
+
+msgid "Why shop with us"
+msgstr ""
+
+msgid "Printed or PDF"
+msgstr ""
+
+msgid "Home delivery, or download right after payment"
+msgstr ""
+
+msgid "Cash on delivery"
+msgstr ""
+
+msgid "For printed books inside Morocco"
+msgstr ""
+
+msgid "Print at home"
+msgstr ""
+
+msgid "Templates sized for standard A4 paper"
+msgstr ""
+
+msgid "Secure checkout"
+msgstr ""
+
+msgid "For home and school"
+msgstr ""
+
+msgid "STEM projects for families and teachers"
+msgstr ""
+
+msgid "Shop"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "Policies"
+msgstr ""
+
+msgid "Contact us"
+msgstr ""
+
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+msgid "This page flew away!"
+msgstr ""
+
+msgid "The page you are looking for does not exist or has moved. Try searching, or go back to the books."
+msgstr ""
+
+msgid "Browse the books"
+msgstr ""
+
+msgid "Skip to content"
+msgstr ""
+
+msgid "Open menu"
+msgstr ""
+
+msgid "Main navigation"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "My account"
+msgstr ""
+
+msgid "On this page"
+msgstr ""
+
+msgid "Last updated: %s"
+msgstr ""
+
+msgid "Announcement bar text"
+msgstr ""
+
+msgid "Printed book delivered to your home, or an instant PDF · Cash on delivery in Morocco"
+msgstr ""
+
+msgid "Announcement bar link"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "WhatsApp number (international, digits only)"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Address / city"
+msgstr ""
+
+msgid "Support hours"
+msgstr ""
+
+msgid "Footer: about text"
+msgstr ""
+
+msgid "Educational books that teach children aged 6–12 to build real models from paper and card: robots, vehicles, buildings and more. Read it. Cut it. Fold it. Build it!"
+msgstr ""
+
+msgid "Footer: payment methods note"
+msgstr ""
+
+msgid "Secure, encrypted checkout"
+msgstr ""
+
+msgid "Sigharal Mubdiin store"
+msgstr ""
+
+msgid "Announcement bar"
+msgstr ""
+
+msgid "Contact details"
+msgstr ""
+
+msgid "Social links"
+msgstr ""
+
+msgid "Footer"
+msgstr ""
+
+msgid "Primary menu"
+msgstr ""
+
+msgid "Footer: Shop"
+msgstr ""
+
+msgid "Footer: Help"
+msgstr ""
+
+msgid "Footer: Legal"
+msgstr ""
+
+msgid "Shop filters"
+msgstr ""
+
+msgid "Shown beside the shop and category pages."
+msgstr ""
+
+msgid "Blog sidebar"
+msgstr ""
+
+msgid "Sigharal Mubdiin"
+msgstr ""
+
+msgid "Close menu"
+msgstr ""
+
+msgid "Paper-engineering books, printed or PDF: choose a project, cut, fold and start building."
+msgstr ""
+
+msgid "Filters"
+msgstr ""
+
+msgid "Cart"
+msgstr ""
+
+msgid "Offer"
+msgstr ""
+
+msgid "PDF edition: download links right after payment"
+msgstr ""
+
+msgid "Print the templates as many times as you need"
+msgstr ""
+
+msgid "Printed edition: carefully packed and shipped"
+msgstr ""
+
+msgid "Cash on delivery available in Morocco"
+msgstr ""
+
+msgid "Choose an option"
+msgstr ""
+
+msgid "Add to cart"
+msgstr ""
+
+msgid "Read it. Cut it. Fold it. Build it!"
+msgstr ""
+
+msgid "Send us a message"
+msgstr ""
+
+msgid "Breadcrumb"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""

@@ -1,0 +1,12 @@
+/* Block editor: match front-end typography and key homepage components. */
+body, .editor-styles-wrapper { font-family: Cairo, "Segoe UI", Tahoma, sans-serif; color: #1D3557; }
+.editor-styles-wrapper .sm-band { padding: 40px 24px; background: #EAF5F8; }
+.editor-styles-wrapper .sm-band--white { background: #fff; }
+.editor-styles-wrapper .sm-band--cream { background: #FFF8EC; }
+.editor-styles-wrapper .sm-band--navy { background: #1D3557; color: #DCEAF1; }
+.editor-styles-wrapper .sm-band--navy h2 { color: #fff; }
+.editor-styles-wrapper .sm-hero { padding: 40px 24px; background: #EAF5F8; }
+.editor-styles-wrapper .sm-educators, .editor-styles-wrapper .sm-newsletter-box { background: #2F7F93; color: #fff; border-radius: 28px; padding: 32px; }
+.editor-styles-wrapper .sm-newsletter-box { background: #1D3557; }
+.editor-styles-wrapper .sm-draft-note { background: #FFF4D6; border: 2px dashed #E0A800; border-radius: 18px; padding: 14px 18px; }
+.editor-styles-wrapper mark.sm-mark { background: linear-gradient(transparent 58%, #FFD166 58%); }
